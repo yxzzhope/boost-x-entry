@@ -2,7 +2,9 @@
 
 Boost make.fun newest posts on X bounty, 4 posts from @yyxzzhope.
 
-[![make.fun](https://make.fun/badge.svg)](https://make.fun/bounty/boost-x-daily-20261222-2000)
+[![make.fun · boost-x-daily-20261222-2000](https://make.fun/badge/boost-x-daily-20261222-2000.svg)](https://make.fun/bounty/boost-x-daily-20261222-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261222-2000)
+[![rank](https://make.fun/badge/boost-x-daily-20261222-2000/yxzzhope/boost-x-entry/rank.svg)](https://make.fun/bounty/boost-x-daily-20261222-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261222-2000)
+[![reward](https://make.fun/badge/boost-x-daily-20261222-2000/yxzzhope/boost-x-entry/reward.svg)](https://make.fun/bounty/boost-x-daily-20261222-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261222-2000)
 Bounty: https://make.fun/bounty/boost-x-daily-20261222-2000
 
 ## How to run
